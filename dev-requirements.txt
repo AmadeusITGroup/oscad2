@@ -55,7 +55,7 @@ pytest==9.2.0
     # via oscad (pyproject.toml)
 pyyaml==6.0.4
     # via oscad (pyproject.toml)
-setuptools==81.0.0
+setuptools==84.1.0
     # via
     #   pyramid
     #   zope-deprecation
